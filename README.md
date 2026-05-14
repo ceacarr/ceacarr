@@ -16,7 +16,7 @@ Hello! I'm Cem, a Management Information Systems student at Nisantası Universit
 ![](https://github-profile-trophy.vercel.app/?username=ceacarr&theme=gruvbox&no-frame=true&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
 
 ---
 [![](https://komarev.com/ghpvc/?username=ceacarr&icon=9&color=7)](https://visitcount.itsvg.in)
