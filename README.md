@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello! I'm Cem, a Management Information Systems student at Nisantası University. I was born in Balıkesir. I'm 24 years old and live in Istanbul. <br>I'm a future Front-End Developer candidate with a great passion for developing user-centric web applications. I have experience developing<br>projects using JavaScript, HTML, CSS, and ASP.NET, and I'm currently focusing on learning React and Node.js. I'm skilled in full-stack development <br>concepts, including API integration and secure authentication. I aim to gain professional experience using my technical skills and in a <br>collaborative development environment.
+Hello! I'm Cem, a Management Information Systems student at Nisantası University. I was born in Balıkesir. I'm 24 years old and live in Istanbul.  I'm a future Front-End Developer<br> candidate with a great passion for developing user-centric web applications. I have experience developing projects using JavaScript, HTML, CSS, and ASP.NET, and I'm currently <br>focusing on learning React and Node.js. I'm skilled in full-stack development  concepts, including API integration and secure authentication. I aim to gain professional experience<br>using my technical skills and in a collaborative development environment.
 
 
 ## 🌐 Socials:
@@ -15,8 +15,8 @@ Hello! I'm Cem, a Management Information Systems student at Nisantası Universit
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=ceacarr&theme=gruvbox&no-frame=true&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=ceacarr&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
 [![](https://komarev.com/ghpvc/?username=ceacarr&icon=9&color=7)](https://visitcount.itsvg.in)
