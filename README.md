@@ -1,5 +1,11 @@
 # 💫 About Me:
-Hello! I'm Cem, a Management Information Systems student at Nisantası University. I was born in Balıkesir. I'm 24 years old and live in Istanbul.  I'm a future Front-End Developer<br> candidate with a great passion for developing user-centric web applications. I have experience developing projects using JavaScript, HTML, CSS, and ASP.NET, and I'm currently <br>focusing on learning React and Node.js. I'm skilled in full-stack development  concepts, including API integration and secure authentication. I aim to gain professional experience<br>using my technical skills and in a collaborative development environment.
+Hi, I’m Cem!
+
+I graduated from Istanbul Nisantasi University in 2026 with a degree in Management Information Systems, focusing on Front-End Development. I build user-centric, modern, and high-performance web applications using HTML, CSS, JavaScript, React, and Node.js.
+
+Passionate about taking projects from design to deployment, I enjoy working in collaborative teams to create seamless user experiences.
+
+Eager to learn new technologies, I am actively seeking opportunities to advance my career as a Front-End Developer.
 
 
 ## 🌐 Socials:
